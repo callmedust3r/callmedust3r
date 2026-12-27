@@ -17,16 +17,6 @@
   <img src="https://shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" />
 </p>
-
----
-
-### 📊 Статистика GitHub
-
-<div align="center">
-  <img height="180em" src="https://vercel.app/api?username=callmedust3r&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="180em" src="https://vercel.app/api/top-langs/?username=callmedust3r&layout=compact&theme=tokyonight&hide_border=true"/>
-</div>
-
 ---
 
 ### 🐍 Активность (Змейка коммитов)
