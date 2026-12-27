@@ -4,8 +4,6 @@
 
 **QA Automation Engineer & Python Enthusiast**
 
-![Typing SVG](https://demolab.com)
-
 </div>
 
 ---
