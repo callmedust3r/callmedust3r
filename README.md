@@ -13,7 +13,7 @@
 <p align="center">
   <img src="https://shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white" />
+  <img src="https://www.w3.org/html/logo/" />
 </p>
 
 
