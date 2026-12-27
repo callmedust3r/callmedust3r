@@ -7,8 +7,8 @@
 </div>
 
 ---
-
-🛠 Мой стек и инструменты
+<p align="center">
+  🛠 Мой стек и инструменты
 
 <p align="center">
   <img src="https://shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
@@ -20,7 +20,8 @@
   <img src="https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white" />
 </p>
 
-🌍Лучший браузер.
+<p align="center">
+  🌍Лучший браузер.
 <p align="center">
   <img src="https://img.shields.io/badge/Firefox-%23FF7139.svg?style=for-the-badge&logo=Firefox-Browser&logoColor=white" />
 
