@@ -21,7 +21,7 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/Postman-%23FF6C37.svg?style=for-the-badge&logo=postman&logoColor=white" />
-  <img src="https://www.svgrepo.com/svg/341068/sql" />
+  <img src="https://cdn.jsdelivr.net/npm/@thesvg/static/dist/svg/github/default.svg" alt="GitHub" width="32" height="32" />
 </p>
 
 <p align="center">
