@@ -1,6 +1,6 @@
 <div align="center">
 
-# Привет! Я callmedust3r 👋
+# Привет! Я Zhura 👋
 
 **QA Automation Engineer & Python Enthusiast**
 
