@@ -22,11 +22,13 @@
 - [qa-hybrid-framework](https://github.com/callmedust3r/qa-hybrid-framework) — Hybrid QA Automation Framework (Python, Pytest, Playwright, GitHub Actions)
 - [qa-portfolio](https://github.com/callmedust3r/qa-portfolio) — учебная документация (чек-листы, тест-кейсы, баг-репорты) *(создать)*
 
-## 🐍 Моя активность
+<p align="center">
+  🐍 Моя активность
+
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/callmedust3r/callmedust3r/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/callmedust3r/callmedust3r/output/github-contribution-grid-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/callmedust3r/callmedust3r/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com/callmedust3r/callmedust3r/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com/callmedust3r/callmedust3r/output/github-contribution-grid-snake.svg" />
+    <img alt="github-snake" src="https://githubusercontent.com/callmedust3r/callmedust3r/output/github-contribution-grid-snake-dark.svg" />
   </picture>
 </div>
