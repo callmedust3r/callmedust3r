@@ -15,8 +15,7 @@
  
 </div>
 
-<p align="center">
- <h2>🛠 Мой стек </h2>
+<h2 align="center">🛠 Мой стек (изучаю)</h2>
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
@@ -25,7 +24,7 @@
 </p>
 
 <p align="center">
- <h2>📂 Мои проекты</h2>
+<h2 align="center">📂 Мои проекты</h2>
 
 - [qa-hybrid-framework](https://github.com/callmedust3r/qa-hybrid-framework) — Hybrid QA Automation Framework (Python, Pytest, Playwright, GitHub Actions)
 - [qa-portfolio](https://github.com/callmedust3r/qa-portfolio) — учебная документация (чек-листы, тест-кейсы, баг-репорты)
