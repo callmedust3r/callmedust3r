@@ -7,10 +7,12 @@
 </div>
 
 ---
-<p align="center">
+<div align="center">
  # 🎯 Моя цель
 <p align="center">
   Стать Junior QA Automation Engineer. Изучаю ручное тестирование, Git, Python, Postman, SQL и Playwright.
+ 
+</div>
 
 ## 🛠 Мой стек (изучаю)
 <p align="center">
