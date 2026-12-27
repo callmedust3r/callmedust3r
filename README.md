@@ -7,8 +7,8 @@
 </div>
 
 ---
-
-## 🎯 Моя цель
+<p align="center">
+  ## 🎯 Моя цель
 Стать Junior QA Automation Engineer. Изучаю ручное тестирование, Git, Python, Postman, SQL и Playwright.
 
 ## 🛠 Мой стек (изучаю)
@@ -18,13 +18,14 @@
   <img src="https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" />
 </p>
 
-## 📂 Мои проекты
+<p align="center">
+  ## 📂 Мои проекты
 - [qa-hybrid-framework](https://github.com/callmedust3r/qa-hybrid-framework) — Hybrid QA Automation Framework (Python, Pytest, Playwright, GitHub Actions)
 - [qa-portfolio](https://github.com/callmedust3r/qa-portfolio) — учебная документация (чек-листы, тест-кейсы, баг-репорты) *(создать)*
 
 <p align="center">
   🐍 Моя активность
-
+  
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/callmedust3r/callmedust3r/output/github-snake-dark.svg" />
