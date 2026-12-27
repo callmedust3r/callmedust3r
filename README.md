@@ -9,7 +9,8 @@
 ---
 <p align="center">
   🎯 Моя цель
- Стать Junior QA Automation Engineer. Изучаю ручное тестирование, Git, Python, Postman, SQL и Playwright.
+<p align="center">
+  Стать Junior QA Automation Engineer. Изучаю ручное тестирование, Git, Python, Postman, SQL и Playwright.
 
 ## 🛠 Мой стек (изучаю)
 <p align="center">
