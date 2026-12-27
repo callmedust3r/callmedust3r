@@ -2,7 +2,7 @@
 
 # Привет! Я Zhura 👋
 
-** Junior QA Engineer & Python Enthusiast **
+**Junior QA Engineer & Python Enthusiast**
 
 </div>
 
