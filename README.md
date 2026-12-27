@@ -25,8 +25,9 @@
 
 <p align="center">
   ## 📂 Мои проекты
+
 - [qa-hybrid-framework](https://github.com/callmedust3r/qa-hybrid-framework) — Hybrid QA Automation Framework (Python, Pytest, Playwright, GitHub Actions)
-- [qa-portfolio](https://github.com/callmedust3r/qa-portfolio) — учебная документация (чек-листы, тест-кейсы, баг-репорты) *(создать)*
+- [qa-portfolio](https://github.com/callmedust3r/qa-portfolio) — учебная документация (чек-листы, тест-кейсы, баг-репорты)
 
 <p align="center">
   🐍 Моя активность
