@@ -29,7 +29,7 @@
 
 
 <p align="center">
-  🌍Лучɯий бᴩᴀуɜᴇᴩ.
+  🌍Любиʍый бᴩᴀуɜᴇᴩ.
 <p align="center">
   <img src="https://img.shields.io/badge/Firefox-%23FF7139.svg?style=for-the-badge&logo=Firefox-Browser&logoColor=white" />
 
