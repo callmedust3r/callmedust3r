@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/callmedust3r/callmedust3r/main/Wallpaper%20Alchemy%20-%20Guts%20Berserk%20Moonlight%20Manga%20Wallpaper%204K.jpg" alt="Banner" width="100%" />
+</p>
+
 <div align="center">
 
 # Привет! Я Zhura 👋
