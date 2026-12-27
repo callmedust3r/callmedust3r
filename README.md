@@ -20,7 +20,9 @@
   <img src="https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white" />
 </p>
 
-🎮Платформы для игры.
+
+<p align="center">
+  🎮Платформы для игры.
 
 <p align="center">
   <img src="https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white" />
@@ -32,8 +34,8 @@
   <img src="https://img.shields.io/badge/Firefox-%23FF7139.svg?style=for-the-badge&logo=Firefox-Browser&logoColor=white" />
 
 
-
-🐍 Моя активность
+<p align="center">
+  🐍 Моя активность
 
 <div align="center">
   <picture>
