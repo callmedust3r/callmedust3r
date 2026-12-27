@@ -20,6 +20,12 @@
   <img src="https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white" />
 </p>
 
+🎮Платформы для игры.
+
+<p align="center">
+  <img src="https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white" />
+
+
 <p align="center">
   🌍Лучший браузер.
 <p align="center">
