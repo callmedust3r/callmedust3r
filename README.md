@@ -26,6 +26,4 @@
     <img alt="github-snake" src="https://githubusercontent.com/callmedust3r/callmedust3r/output/github-contribution-grid-snake-dark.svg" />
   </picture>
 </div>
-
-
 ![snake gif](https://github.com/callmedust3r/callmedust3r/blob/output/github-snake-dark.svg)
