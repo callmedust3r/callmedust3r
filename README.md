@@ -35,7 +35,7 @@
 
 
 <p align="center">
-  🐍 Моя активность
+  🐍 ⲙⲟя ⲁⲕⲧυⲃⲏⲟⲥⲧь
 
 <div align="center">
   <picture>
