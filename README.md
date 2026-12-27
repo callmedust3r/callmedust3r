@@ -50,3 +50,7 @@
     <img alt="github-snake" src="https://raw.githubusercontent.com/callmedust3r/callmedust3r/output/github-snake-dark.svg" />
   </picture>
 </div>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=callmedust3r&color=blueviolet&style=for-the-badge" alt="Profile views" />
+</p>
