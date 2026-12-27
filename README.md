@@ -17,7 +17,7 @@
   <img src="https://shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" />
 </p>
-🐍 Активность (Змейка коммитов)
+🐍 Моя активность
 
 <div align="center">
   <picture>
