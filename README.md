@@ -24,5 +24,8 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com/callmedust3r/callmedust3r/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com/callmedust3r/callmedust3r/output/github-contribution-grid-snake.svg" />
     <img alt="github-snake" src="https://githubusercontent.com/callmedust3r/callmedust3r/output/github-contribution-grid-snake-dark.svg" />
-  </picture>
+  </picture>ы
 </div>
+
+
+![snake gif](https://github.com/callmedust3r/callmedust3r/blob/output/github-snake-dark.svg)
