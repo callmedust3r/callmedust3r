@@ -15,7 +15,7 @@
 <h2 align="center">🎯 Моя цель</h2>
 
 <p align="center">
-Стать Junior QA Automation Engineer. Изучаю ручное тестирование, Git, Python, Postman, SQL и Playwright.
+Стать QA Automation Engineer. Изучаю ручное тестирование, Git, Python, Postman, SQL и Playwright.
 </p>
 
 <h2 align="center">🛠 Мой стек</h2>
